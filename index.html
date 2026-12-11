@@ -1,9 +1,11 @@
+
 <!doctype html>
 <html lang="fr">
 
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Budgetify</title>
 
     <link rel="stylesheet" href="css/style.css">
@@ -12,17 +14,43 @@
 
 <body>
 
+    <!-- En-tête de la page -->
     <header>
-        <p>Le haut de la page</p>
+        <p>Décembre 2026</p>
+        <h1>Budgetify</h1>
+        <button>Calendrier</button>
     </header>
 
+    <!-- Contenu principal -->
     <main>
-        <section>
-            <p>Le contenu principal</p>
-        </section>
-    </main>
 
-    <!-- Le reste du contenu -->
+        <!-- Carte du solde -->
+        <section>
+            <h2>Solde du mois</h2>
+
+            <p>1 248,60 €</p>
+
+            <!-- Revenus et dépenses -->
+            <div>
+
+                <div>
+                    <p>Revenus</p>
+                    <p>2 000,00 €</p>
+                </div>
+
+                <div>
+                    <p>Dépenses</p>
+                    <p>751,40 €</p>
+                </div>
+
+            </div>
+
+            <!-- Barre de progression -->
+            <progress value="751.40" max="2000"></progress>
+
+        </section>
+
+    </main>
 
 </body>
 </html>
